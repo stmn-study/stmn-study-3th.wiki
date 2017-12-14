@@ -4,6 +4,7 @@ JSONとはJavaScript Object Notationの略で、XMLなどと同様のテキス�
 
 分かりやすいので続きはこちらから。 参考URL  [JSONとは？](https://thinkit.co.jp/article/70/1)
 
+今回は、JSONでGoogleMap上に表示するマーカーの 「画像」と「場所」の2つの情報を扱います。
 
-
-
+通常のWEBサービスでは、JSONをサーバーから動的に取得しますが、今回はサーバーサイドの知識は扱わないので、ローカルに静的なJSONファイルを
+作って、そこから読み取りましょう。
