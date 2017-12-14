@@ -7,7 +7,7 @@
 
 # GoogleMapAPI で オリジナルのグルメマップを作ろう！
 
-TUNAGの開発で用いているGoogleMAPAPIを使って、オリジナルのグルメマップをつくります。
+TUNAGの開発で用いているGoogleMapAPIを使って、オリジナルのグルメマップをつくります。
 
 #スケジュール
 
